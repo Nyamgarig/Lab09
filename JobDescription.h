@@ -1,5 +1,5 @@
-#ifndef COMPONENTS_H
-#define COMPONENTS_H
+#ifndef JOBDESCRIPTION_H
+#define JOBDESCRIPTION_H
 #include <string>
 using namespace std;
 

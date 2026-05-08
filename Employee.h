@@ -4,7 +4,8 @@
 #include "Person.h"
 #include "Spouse.h"
 #include "Child.h"
-#include "Components.h"
+#include "Division.h"
+#include "JobDescription.h"
 
 class Employee : public Person {
     string CompanyID;
